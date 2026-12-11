@@ -1,0 +1,25 @@
+{
+  "status": "passed",
+  "explained_DOI_groups": 1027,
+  "local_SHAP_rows": 46200,
+  "duplicate_local_keys": 0,
+  "max_archived_prediction_difference": 7.105427357601002e-15,
+  "max_SHAP_additivity_residual": 4.973799150320701e-14,
+  "max_terminal_path_prediction_difference": 0.0,
+  "median_local_SHAP_MCSE": 0.061115277768304443,
+  "p95_local_SHAP_MCSE": 0.36963091487290717,
+  "chronological_PCE_median_SHAP_MCSE": 0.07360263634543115,
+  "chronological_PCE_p95_SHAP_MCSE": 0.301302577038165,
+  "unmapped_encoded_features": 0,
+  "grouped_boundary_DOI_overlap": 0,
+  "chronological_boundary_DOI_overlap": 0,
+  "bootstrap_replicates": 1000,
+  "SHAP_permutations": 48,
+  "ALE_top_features": [
+    "bandgap_eV",
+    "thickness_mean_nm",
+    "log10_cell_area_cm2"
+  ],
+  "finite_SHAP_values": true,
+  "finite_ALE_values": true
+}

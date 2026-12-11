@@ -1,0 +1,121 @@
+scheme,fold,target,feature,feature_label,ALE_range,ALE_max_abs,n_bins,n_records,rank
+DOI-grouped 5-fold,fold_1,PCE,bandgap_eV,Bandgap,2.569139646928482,2.0825728546795133,3,116,1.0
+DOI-grouped 5-fold,fold_1,Voc,bandgap_eV,Bandgap,0.0113132217784508,0.0091796005720207,3,116,1.0
+DOI-grouped 5-fold,fold_1,Jsc,bandgap_eV,Bandgap,4.1306005928488805,3.347720822241192,3,116,1.0
+DOI-grouped 5-fold,fold_1,FF,bandgap_eV,Bandgap,2.569080168205512,2.0845747170614457,3,116,1.0
+DOI-grouped 5-fold,fold_1,PCE,thickness_mean_nm,Absorber thickness,0.1397821738139301,0.1082481991113678,7,47,4.0
+DOI-grouped 5-fold,fold_1,Voc,thickness_mean_nm,Absorber thickness,0.0017906937813093,0.0012820152547779,7,47,5.0
+DOI-grouped 5-fold,fold_1,Jsc,thickness_mean_nm,Absorber thickness,0.2288478430852092,0.1412845805519458,7,47,4.0
+DOI-grouped 5-fold,fold_1,FF,thickness_mean_nm,Absorber thickness,0.2730564805553406,0.1530479963384144,7,47,5.0
+DOI-grouped 5-fold,fold_1,PCE,anneal_temp_mean_C,Annealing temperature,0.3262141224585653,0.2703800039906014,5,134,3.0
+DOI-grouped 5-fold,fold_1,Voc,anneal_temp_mean_C,Annealing temperature,0.0049227183158929,0.0025107275117086,5,134,3.0
+DOI-grouped 5-fold,fold_1,Jsc,anneal_temp_mean_C,Annealing temperature,0.2182525398553197,0.1670393579665317,5,134,5.0
+DOI-grouped 5-fold,fold_1,FF,anneal_temp_mean_C,Annealing temperature,0.9494426270026322,0.7736146975824256,5,134,3.0
+DOI-grouped 5-fold,fold_1,PCE,anneal_time_mean_min,Annealing time,0.1234277591525967,0.0883973884729466,7,131,5.0
+DOI-grouped 5-fold,fold_1,Voc,anneal_time_mean_min,Annealing time,0.0061980761126808,0.0035430252454224,7,131,2.0
+DOI-grouped 5-fold,fold_1,Jsc,anneal_time_mean_min,Annealing time,0.2786291548493311,0.1532931950664424,7,131,2.0
+DOI-grouped 5-fold,fold_1,FF,anneal_time_mean_min,Annealing time,0.2966471976585175,0.220846586314458,7,131,4.0
+DOI-grouped 5-fold,fold_1,PCE,log10_cell_area_cm2,Log cell area,0.3654227347546552,0.2397016547109781,6,146,2.0
+DOI-grouped 5-fold,fold_1,Voc,log10_cell_area_cm2,Log cell area,0.0032954840470507,0.002579714839431,6,146,4.0
+DOI-grouped 5-fold,fold_1,Jsc,log10_cell_area_cm2,Log cell area,0.276073332287797,0.1721951518126768,6,146,3.0
+DOI-grouped 5-fold,fold_1,FF,log10_cell_area_cm2,Log cell area,1.2706795728196671,0.827301509310068,6,146,2.0
+DOI-grouped 5-fold,fold_2,PCE,bandgap_eV,Bandgap,2.500242668768828,2.1474581278903764,3,113,1.0
+DOI-grouped 5-fold,fold_2,Voc,bandgap_eV,Bandgap,0.0071167203995573,0.0062400955560104,3,113,2.0
+DOI-grouped 5-fold,fold_2,Jsc,bandgap_eV,Bandgap,3.8403436386578953,3.2988366834394487,3,113,1.0
+DOI-grouped 5-fold,fold_2,FF,bandgap_eV,Bandgap,3.316463422869389,2.848975141479249,3,113,1.0
+DOI-grouped 5-fold,fold_2,PCE,thickness_mean_nm,Absorber thickness,0.371475572583304,0.3205587747984947,8,45,2.0
+DOI-grouped 5-fold,fold_2,Voc,thickness_mean_nm,Absorber thickness,0.002963949421803,0.0021487424963776,8,45,5.0
+DOI-grouped 5-fold,fold_2,Jsc,thickness_mean_nm,Absorber thickness,0.3769521202186504,0.3189480092060689,8,45,2.0
+DOI-grouped 5-fold,fold_2,FF,thickness_mean_nm,Absorber thickness,0.4035950736654872,0.3495966809785211,8,45,4.0
+DOI-grouped 5-fold,fold_2,PCE,anneal_temp_mean_C,Annealing temperature,0.360055050605722,0.2634603226499389,5,135,3.0
+DOI-grouped 5-fold,fold_2,Voc,anneal_temp_mean_C,Annealing temperature,0.0072807490706301,0.0052421675920599,5,135,1.0
+DOI-grouped 5-fold,fold_2,Jsc,anneal_temp_mean_C,Annealing temperature,0.2686567749175859,0.1849233886951085,5,135,3.0
+DOI-grouped 5-fold,fold_2,FF,anneal_temp_mean_C,Annealing temperature,0.8795951635668353,0.7401341195791828,5,135,2.0
+DOI-grouped 5-fold,fold_2,PCE,anneal_time_mean_min,Annealing time,0.1291616843476981,0.0649401729636389,7,136,5.0
+DOI-grouped 5-fold,fold_2,Voc,anneal_time_mean_min,Annealing time,0.0064604032077102,0.0034428729311956,7,136,4.0
+DOI-grouped 5-fold,fold_2,Jsc,anneal_time_mean_min,Annealing time,0.1491305315449054,0.1147502463109113,7,136,4.0
+DOI-grouped 5-fold,fold_2,FF,anneal_time_mean_min,Annealing time,0.2866839931033625,0.1850701373766097,7,136,5.0
+DOI-grouped 5-fold,fold_2,PCE,log10_cell_area_cm2,Log cell area,0.1330234685729299,0.087376254116768,6,136,4.0
+DOI-grouped 5-fold,fold_2,Voc,log10_cell_area_cm2,Log cell area,0.0068491835602509,0.0049836522527685,6,136,3.0
+DOI-grouped 5-fold,fold_2,Jsc,log10_cell_area_cm2,Log cell area,0.0809964725247825,0.0561450033432029,6,136,5.0
+DOI-grouped 5-fold,fold_2,FF,log10_cell_area_cm2,Log cell area,0.6376409793717177,0.3539932152626401,6,136,3.0
+DOI-grouped 5-fold,fold_3,PCE,bandgap_eV,Bandgap,2.3039755386966023,1.9613211417623369,3,114,1.0
+DOI-grouped 5-fold,fold_3,Voc,bandgap_eV,Bandgap,0.0099750706082893,0.0085715599367081,3,114,1.0
+DOI-grouped 5-fold,fold_3,Jsc,bandgap_eV,Bandgap,3.353608310491658,2.854773945923874,3,114,1.0
+DOI-grouped 5-fold,fold_3,FF,bandgap_eV,Bandgap,3.3132458768682773,2.820957439184479,3,114,1.0
+DOI-grouped 5-fold,fold_3,PCE,thickness_mean_nm,Absorber thickness,0.4894733511364091,0.3543253273049566,7,47,2.0
+DOI-grouped 5-fold,fold_3,Voc,thickness_mean_nm,Absorber thickness,0.0062609874938966,0.0040533313442724,7,47,3.0
+DOI-grouped 5-fold,fold_3,Jsc,thickness_mean_nm,Absorber thickness,0.501213479025562,0.3683728735701401,7,47,2.0
+DOI-grouped 5-fold,fold_3,FF,thickness_mean_nm,Absorber thickness,0.5939308165475592,0.45378014753561,7,47,3.0
+DOI-grouped 5-fold,fold_3,PCE,anneal_temp_mean_C,Annealing temperature,0.1773883576631245,0.1301345431660124,5,136,4.0
+DOI-grouped 5-fold,fold_3,Voc,anneal_temp_mean_C,Annealing temperature,0.003578262746753,0.0029825219466028,5,136,5.0
+DOI-grouped 5-fold,fold_3,Jsc,anneal_temp_mean_C,Annealing temperature,0.152331583880799,0.119024012577023,5,136,4.0
+DOI-grouped 5-fold,fold_3,FF,anneal_temp_mean_C,Annealing temperature,0.4226336468340276,0.3050885094257375,5,136,5.0
+DOI-grouped 5-fold,fold_3,PCE,anneal_time_mean_min,Annealing time,0.233676419599447,0.1185073066087498,7,139,3.0
+DOI-grouped 5-fold,fold_3,Voc,anneal_time_mean_min,Annealing time,0.0076203037635572,0.0039173783075805,7,139,2.0
+DOI-grouped 5-fold,fold_3,Jsc,anneal_time_mean_min,Annealing time,0.1566367501415596,0.0901673351228529,7,139,3.0
+DOI-grouped 5-fold,fold_3,FF,anneal_time_mean_min,Annealing time,0.5368823445270067,0.2892067226406241,7,139,4.0
+DOI-grouped 5-fold,fold_3,PCE,log10_cell_area_cm2,Log cell area,0.1225563196326014,0.0741608477233511,6,136,5.0
+DOI-grouped 5-fold,fold_3,Voc,log10_cell_area_cm2,Log cell area,0.004816398168926,0.0024303696326688,6,136,4.0
+DOI-grouped 5-fold,fold_3,Jsc,log10_cell_area_cm2,Log cell area,0.1305085794218233,0.0736808404129085,6,136,5.0
+DOI-grouped 5-fold,fold_3,FF,log10_cell_area_cm2,Log cell area,0.5997969434293646,0.3244153839847348,6,136,2.0
+DOI-grouped 5-fold,fold_4,PCE,bandgap_eV,Bandgap,2.2180869554584897,1.8459593625277635,3,107,1.0
+DOI-grouped 5-fold,fold_4,Voc,bandgap_eV,Bandgap,0.0063609252547564,0.0053382086388924,3,107,4.0
+DOI-grouped 5-fold,fold_4,Jsc,bandgap_eV,Bandgap,3.415533422829925,2.842496196668949,3,107,1.0
+DOI-grouped 5-fold,fold_4,FF,bandgap_eV,Bandgap,2.3451895941326,1.9527707440132651,3,107,1.0
+DOI-grouped 5-fold,fold_4,PCE,thickness_mean_nm,Absorber thickness,0.473710015077473,0.3532301705933589,8,35,2.0
+DOI-grouped 5-fold,fold_4,Voc,thickness_mean_nm,Absorber thickness,0.0067755692920198,0.0039182383847752,8,35,2.0
+DOI-grouped 5-fold,fold_4,Jsc,thickness_mean_nm,Absorber thickness,0.568049997910612,0.4378584911599861,8,35,2.0
+DOI-grouped 5-fold,fold_4,FF,thickness_mean_nm,Absorber thickness,0.6846348252403825,0.3741036563960281,8,35,3.0
+DOI-grouped 5-fold,fold_4,PCE,anneal_temp_mean_C,Annealing temperature,0.2458730659398135,0.2010243687444919,5,137,4.0
+DOI-grouped 5-fold,fold_4,Voc,anneal_temp_mean_C,Annealing temperature,0.0028099103594734,0.0020638489727335,5,137,5.0
+DOI-grouped 5-fold,fold_4,Jsc,anneal_temp_mean_C,Annealing temperature,0.1964567671414286,0.1574840712392836,5,137,3.0
+DOI-grouped 5-fold,fold_4,FF,anneal_temp_mean_C,Annealing temperature,0.7583180104227428,0.5743231745807978,5,137,2.0
+DOI-grouped 5-fold,fold_4,PCE,anneal_time_mean_min,Annealing time,0.1747505451263782,0.1192870947951808,7,136,5.0
+DOI-grouped 5-fold,fold_4,Voc,anneal_time_mean_min,Annealing time,0.0067749344571837,0.0048443457190253,7,136,3.0
+DOI-grouped 5-fold,fold_4,Jsc,anneal_time_mean_min,Annealing time,0.1940114693071077,0.1012806424380505,7,136,4.0
+DOI-grouped 5-fold,fold_4,FF,anneal_time_mean_min,Annealing time,0.3241838281890253,0.1915227266541521,7,136,5.0
+DOI-grouped 5-fold,fold_4,PCE,log10_cell_area_cm2,Log cell area,0.2696191806370459,0.2082780524752318,6,140,3.0
+DOI-grouped 5-fold,fold_4,Voc,log10_cell_area_cm2,Log cell area,0.0119153237422736,0.0080172833204564,6,140,1.0
+DOI-grouped 5-fold,fold_4,Jsc,log10_cell_area_cm2,Log cell area,0.1829177326452223,0.1471361803672741,6,140,5.0
+DOI-grouped 5-fold,fold_4,FF,log10_cell_area_cm2,Log cell area,0.5826986135684138,0.4591403665006912,6,140,4.0
+DOI-grouped 5-fold,fold_5,PCE,bandgap_eV,Bandgap,1.7901755160611483,1.4909915189256149,3,113,1.0
+DOI-grouped 5-fold,fold_5,Voc,bandgap_eV,Bandgap,0.0168346371495812,0.0140331136196958,3,113,1.0
+DOI-grouped 5-fold,fold_5,Jsc,bandgap_eV,Bandgap,2.724551137029872,2.266620127544086,3,113,1.0
+DOI-grouped 5-fold,fold_5,FF,bandgap_eV,Bandgap,2.141465900228696,1.7884611194923608,3,113,1.0
+DOI-grouped 5-fold,fold_5,PCE,thickness_mean_nm,Absorber thickness,0.2607526653053242,0.159929038863886,8,42,3.0
+DOI-grouped 5-fold,fold_5,Voc,thickness_mean_nm,Absorber thickness,0.00298572941289,0.0015168581215414,8,42,5.0
+DOI-grouped 5-fold,fold_5,Jsc,thickness_mean_nm,Absorber thickness,0.2821607188601448,0.1595906201268389,8,42,2.0
+DOI-grouped 5-fold,fold_5,FF,thickness_mean_nm,Absorber thickness,0.307089064544163,0.1940001875561578,8,42,5.0
+DOI-grouped 5-fold,fold_5,PCE,anneal_temp_mean_C,Annealing temperature,0.3268994341625467,0.2097628050151616,5,132,2.0
+DOI-grouped 5-fold,fold_5,Voc,anneal_temp_mean_C,Annealing temperature,0.0061078657509756,0.0036718614655754,5,132,3.0
+DOI-grouped 5-fold,fold_5,Jsc,anneal_temp_mean_C,Annealing temperature,0.2362436724495821,0.161462929042594,5,132,3.0
+DOI-grouped 5-fold,fold_5,FF,anneal_temp_mean_C,Annealing temperature,0.8320791770676108,0.5275463397305409,5,132,2.0
+DOI-grouped 5-fold,fold_5,PCE,anneal_time_mean_min,Annealing time,0.1486491566418992,0.1059359070972259,7,129,5.0
+DOI-grouped 5-fold,fold_5,Voc,anneal_time_mean_min,Annealing time,0.0045806686798599,0.0026746947011278,7,129,4.0
+DOI-grouped 5-fold,fold_5,Jsc,anneal_time_mean_min,Annealing time,0.1495706384160905,0.1111474418711552,7,129,5.0
+DOI-grouped 5-fold,fold_5,FF,anneal_time_mean_min,Annealing time,0.3992679653747587,0.2678704436117838,7,129,4.0
+DOI-grouped 5-fold,fold_5,PCE,log10_cell_area_cm2,Log cell area,0.1804980812001414,0.1203613935920626,6,142,4.0
+DOI-grouped 5-fold,fold_5,Voc,log10_cell_area_cm2,Log cell area,0.0071787447415401,0.0052821738401444,6,142,2.0
+DOI-grouped 5-fold,fold_5,Jsc,log10_cell_area_cm2,Log cell area,0.151793012033763,0.1088013345711271,6,142,4.0
+DOI-grouped 5-fold,fold_5,FF,log10_cell_area_cm2,Log cell area,0.5614903694061273,0.3626449681272682,6,142,3.0
+Chronological >2018,holdout_2019_onward,PCE,bandgap_eV,Bandgap,1.7699570585297264,1.3967528406774927,3,141,1.0
+Chronological >2018,holdout_2019_onward,Voc,bandgap_eV,Bandgap,0.0331189908563994,0.0260739693601187,3,141,1.0
+Chronological >2018,holdout_2019_onward,Jsc,bandgap_eV,Bandgap,2.961238804211204,2.3366396467466486,3,141,1.0
+Chronological >2018,holdout_2019_onward,FF,bandgap_eV,Bandgap,1.754211834218106,1.3834649614243606,3,141,1.0
+Chronological >2018,holdout_2019_onward,PCE,thickness_mean_nm,Absorber thickness,0.5249654359756495,0.4285423815235634,8,75,2.0
+Chronological >2018,holdout_2019_onward,Voc,thickness_mean_nm,Absorber thickness,0.0059287177251194,0.0045365177775207,8,75,3.0
+Chronological >2018,holdout_2019_onward,Jsc,thickness_mean_nm,Absorber thickness,0.5761209210154788,0.4400852904261386,8,75,2.0
+Chronological >2018,holdout_2019_onward,FF,thickness_mean_nm,Absorber thickness,0.468945769839319,0.2778360007265489,8,75,3.0
+Chronological >2018,holdout_2019_onward,PCE,anneal_temp_mean_C,Annealing temperature,0.2918100534180005,0.2418943314457748,5,254,4.0
+Chronological >2018,holdout_2019_onward,Voc,anneal_temp_mean_C,Annealing temperature,0.0028465206957181,0.0015553426753964,5,254,5.0
+Chronological >2018,holdout_2019_onward,Jsc,anneal_temp_mean_C,Annealing temperature,0.2738904917295937,0.2224293511712932,5,254,3.0
+Chronological >2018,holdout_2019_onward,FF,anneal_temp_mean_C,Annealing temperature,0.7178697717486492,0.5379009800269788,5,254,2.0
+Chronological >2018,holdout_2019_onward,PCE,anneal_time_mean_min,Annealing time,0.0936528582503254,0.0614270519560871,7,268,5.0
+Chronological >2018,holdout_2019_onward,Voc,anneal_time_mean_min,Annealing time,0.0048894936501847,0.0025526834485803,7,268,4.0
+Chronological >2018,holdout_2019_onward,Jsc,anneal_time_mean_min,Annealing time,0.1785724476782678,0.1119913148814853,7,268,4.0
+Chronological >2018,holdout_2019_onward,FF,anneal_time_mean_min,Annealing time,0.1771738532957204,0.110918674538769,7,268,5.0
+Chronological >2018,holdout_2019_onward,PCE,log10_cell_area_cm2,Log cell area,0.2960288660761097,0.202592685479385,6,272,3.0
+Chronological >2018,holdout_2019_onward,Voc,log10_cell_area_cm2,Log cell area,0.0083836330639592,0.0051716292014023,6,272,2.0
+Chronological >2018,holdout_2019_onward,Jsc,log10_cell_area_cm2,Log cell area,0.146583501662001,0.0942388627348818,6,272,5.0
+Chronological >2018,holdout_2019_onward,FF,log10_cell_area_cm2,Log cell area,0.325236780710333,0.1997090788794893,6,272,4.0

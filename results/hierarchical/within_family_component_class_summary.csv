@@ -1,0 +1,137 @@
+scheme,target,parent_family,subgroup_class,mean_abs_hierarchical_SHAP,class_attribution_mass_percent
+Chronological >2018,FF,Absorber composition,category,0.1079804536147178,3.2505088431993743
+Chronological >2018,FF,Absorber composition,class flag,0.7366728266831242,22.17587959226535
+Chronological >2018,FF,Absorber composition,composition,2.4741943918518117,74.48006080067468
+Chronological >2018,FF,Absorber composition,data completeness,0.0031077146394498825,0.09355076386060984
+Chronological >2018,FF,Electron-transport layer,category,0.4013333564342789,20.93818412934297
+Chronological >2018,FF,Electron-transport layer,count,0.6760654277190986,35.271382709958154
+Chronological >2018,FF,Electron-transport layer,material,0.8190315680746812,42.73014815527911
+Chronological >2018,FF,Electron-transport layer,other material,0.020323048903066625,1.060285005419762
+Chronological >2018,FF,Hole-transport layer,category,0.60048001812922,32.31920543328767
+Chronological >2018,FF,Hole-transport layer,count,0.20167571927619166,10.8546476242456
+Chronological >2018,FF,Hole-transport layer,material,1.0332975768552268,55.61443453879582
+Chronological >2018,FF,Hole-transport layer,other material,0.02251321084070614,1.2117124036708966
+Chronological >2018,FF,Solvent/additive/quench,category,1.213051803323819,30.32747709420131
+Chronological >2018,FF,Solvent/additive/quench,count,1.4865962189337376,37.166354029156025
+Chronological >2018,FF,Solvent/additive/quench,material,1.2325361177094172,30.814603939572898
+Chronological >2018,FF,Solvent/additive/quench,other material,0.06765996033821639,1.6915649370697698
+Chronological >2018,FF,Thermal processing,process,0.9248096931074468,100.00000000000001
+Chronological >2018,Jsc,Absorber composition,category,0.0944858899535461,3.0740512366431476
+Chronological >2018,Jsc,Absorber composition,class flag,0.6284388542913835,20.44594423716413
+Chronological >2018,Jsc,Absorber composition,composition,2.3484534330804148,76.40575946005312
+Chronological >2018,Jsc,Absorber composition,data completeness,0.002282041062048287,0.07424506613959979
+Chronological >2018,Jsc,Electron-transport layer,category,0.17256980624261065,36.28951410778088
+Chronological >2018,Jsc,Electron-transport layer,count,0.08198782661715798,17.24112957806052
+Chronological >2018,Jsc,Electron-transport layer,material,0.21219912546046785,44.62311991143091
+Chronological >2018,Jsc,Electron-transport layer,other material,0.00877952395147832,1.846236402727694
+Chronological >2018,Jsc,Hole-transport layer,category,0.20549494476315167,27.459156530571025
+Chronological >2018,Jsc,Hole-transport layer,count,0.08254418205382137,11.029923963902137
+Chronological >2018,Jsc,Hole-transport layer,material,0.4537666627673292,60.63433743172645
+Chronological >2018,Jsc,Hole-transport layer,other material,0.006560040714849888,0.8765820738003999
+Chronological >2018,Jsc,Solvent/additive/quench,category,0.5054146752253951,29.2762094074476
+Chronological >2018,Jsc,Solvent/additive/quench,count,0.6515724566906904,37.742417506366984
+Chronological >2018,Jsc,Solvent/additive/quench,material,0.5436790753927673,31.492679658634472
+Chronological >2018,Jsc,Solvent/additive/quench,other material,0.02570030480122323,1.4886934275509471
+Chronological >2018,Jsc,Thermal processing,process,0.31985570681591907,100.0
+Chronological >2018,PCE,Absorber composition,category,0.0673150101415453,2.763485070212494
+Chronological >2018,PCE,Absorber composition,class flag,0.49662903439175254,20.388126200825223
+Chronological >2018,PCE,Absorber composition,composition,1.8703018466124923,76.78155613490084
+Chronological >2018,PCE,Absorber composition,data completeness,0.001627957681235381,0.06683259406144167
+Chronological >2018,PCE,Electron-transport layer,category,0.22008149609596528,30.9789193509785
+Chronological >2018,PCE,Electron-transport layer,count,0.12710451273835413,17.891374418637817
+Chronological >2018,PCE,Electron-transport layer,material,0.35195085969187734,49.540999544768646
+Chronological >2018,PCE,Electron-transport layer,other material,0.011286544255029975,1.5887066856150533
+Chronological >2018,PCE,Hole-transport layer,category,0.36980131214011713,32.67470820573042
+Chronological >2018,PCE,Hole-transport layer,count,0.09942272800962185,8.78474067042034
+Chronological >2018,PCE,Hole-transport layer,material,0.654383940675699,57.81970916315445
+Chronological >2018,PCE,Hole-transport layer,other material,0.00815824585891297,0.7208419606947948
+Chronological >2018,PCE,Solvent/additive/quench,category,0.6560756690672458,30.88318419930669
+Chronological >2018,PCE,Solvent/additive/quench,count,0.7586663625660133,35.712394355753304
+Chronological >2018,PCE,Solvent/additive/quench,material,0.6811763620877601,32.06473895378325
+Chronological >2018,PCE,Solvent/additive/quench,other material,0.028459924373441983,1.3396824911567613
+Chronological >2018,PCE,Thermal processing,process,0.39532043146057894,100.0
+Chronological >2018,Voc,Absorber composition,category,0.002350644472004055,2.6940091503177284
+Chronological >2018,Voc,Absorber composition,class flag,0.015682877107816653,17.97371526615685
+Chronological >2018,Voc,Absorber composition,composition,0.06913528805872504,79.23405723761698
+Chronological >2018,Voc,Absorber composition,data completeness,8.56999360346674e-05,0.09821834590843209
+Chronological >2018,Voc,Electron-transport layer,category,0.006588816681295273,29.37511899325618
+Chronological >2018,Voc,Electron-transport layer,count,0.002373920269973748,10.583719927881326
+Chronological >2018,Voc,Electron-transport layer,material,0.01312787431844245,58.528395747830785
+Chronological >2018,Voc,Electron-transport layer,other material,0.0003393121045833079,1.5127653310317037
+Chronological >2018,Voc,Hole-transport layer,category,0.013530743103999099,35.209381972991906
+Chronological >2018,Voc,Hole-transport layer,count,0.0032626898223228175,8.49009484036427
+Chronological >2018,Voc,Hole-transport layer,material,0.021286745675349297,55.39186973580108
+Chronological >2018,Voc,Hole-transport layer,other material,0.0003491897819548875,0.9086534508427402
+Chronological >2018,Voc,Solvent/additive/quench,category,0.017788402539611857,34.44573030448245
+Chronological >2018,Voc,Solvent/additive/quench,count,0.018238344014751672,35.31700374631931
+Chronological >2018,Voc,Solvent/additive/quench,material,0.014792004376152698,28.64345981990566
+Chronological >2018,Voc,Solvent/additive/quench,other material,0.0008230705154846959,1.5938061292925862
+Chronological >2018,Voc,Thermal processing,process,0.009864926674760044,100.0
+DOI-grouped 5-fold,FF,Absorber composition,category,0.06409235594986697,2.62547194636583
+DOI-grouped 5-fold,FF,Absorber composition,class flag,0.5187434785382586,21.249748586676038
+DOI-grouped 5-fold,FF,Absorber composition,composition,1.8558239612694751,76.02176071539193
+DOI-grouped 5-fold,FF,Absorber composition,data completeness,0.002514867661805081,0.103018751566201
+DOI-grouped 5-fold,FF,Electron-transport layer,category,0.3664511095636699,17.453096063880118
+DOI-grouped 5-fold,FF,Electron-transport layer,count,0.8498292693965833,40.475117934111694
+DOI-grouped 5-fold,FF,Electron-transport layer,material,0.8392480150875817,39.97116080828599
+DOI-grouped 5-fold,FF,Electron-transport layer,other material,0.04410543723586031,2.100625193722216
+DOI-grouped 5-fold,FF,Hole-transport layer,category,0.49177905745966133,26.786551135047777
+DOI-grouped 5-fold,FF,Hole-transport layer,count,0.3372388305325932,18.368950531257624
+DOI-grouped 5-fold,FF,Hole-transport layer,material,0.982090512486731,53.493163917678494
+DOI-grouped 5-fold,FF,Hole-transport layer,other material,0.024809388938156023,1.3513344160161112
+DOI-grouped 5-fold,FF,Solvent/additive/quench,category,0.8446862331606647,22.915127048959153
+DOI-grouped 5-fold,FF,Solvent/additive/quench,count,1.5795695324005297,42.851457851022445
+DOI-grouped 5-fold,FF,Solvent/additive/quench,material,1.2468215886031744,33.8244829720013
+DOI-grouped 5-fold,FF,Solvent/additive/quench,other material,0.015073856588058066,0.4089321280171019
+DOI-grouped 5-fold,FF,Thermal processing,process,0.8390715461662618,100.0
+DOI-grouped 5-fold,Jsc,Absorber composition,category,0.038620704956397744,1.6905248650602058
+DOI-grouped 5-fold,Jsc,Absorber composition,class flag,0.42227101535723977,18.48385864684686
+DOI-grouped 5-fold,Jsc,Absorber composition,composition,1.8229333154724934,79.79435125878993
+DOI-grouped 5-fold,Jsc,Absorber composition,data completeness,0.0007142664513620106,0.03126522930301323
+DOI-grouped 5-fold,Jsc,Electron-transport layer,category,0.14327189346441055,28.492630665822624
+DOI-grouped 5-fold,Jsc,Electron-transport layer,count,0.13171679605149852,26.194656409095934
+DOI-grouped 5-fold,Jsc,Electron-transport layer,material,0.21336729580259695,42.432576330673484
+DOI-grouped 5-fold,Jsc,Electron-transport layer,other material,0.01448243330553318,2.880136594407947
+DOI-grouped 5-fold,Jsc,Hole-transport layer,category,0.2092136303557397,27.010747487497053
+DOI-grouped 5-fold,Jsc,Hole-transport layer,count,0.1104677272259197,14.262053005549603
+DOI-grouped 5-fold,Jsc,Hole-transport layer,material,0.44418103162752737,57.34646286490355
+DOI-grouped 5-fold,Jsc,Hole-transport layer,other material,0.010694592053853586,1.3807366420497982
+DOI-grouped 5-fold,Jsc,Solvent/additive/quench,category,0.36531805021678876,23.169701351728904
+DOI-grouped 5-fold,Jsc,Solvent/additive/quench,count,0.6820762792296053,43.259575264540636
+DOI-grouped 5-fold,Jsc,Solvent/additive/quench,material,0.5178332448707235,32.84272875794512
+DOI-grouped 5-fold,Jsc,Solvent/additive/quench,other material,0.011478334279019913,0.7279946257853475
+DOI-grouped 5-fold,Jsc,Thermal processing,process,0.2991632261326488,100.0
+DOI-grouped 5-fold,PCE,Absorber composition,category,0.03249411339483601,1.8996314252539477
+DOI-grouped 5-fold,PCE,Absorber composition,class flag,0.3227906448377679,18.870594967802923
+DOI-grouped 5-fold,PCE,Absorber composition,composition,1.354562277245981,79.18877607317472
+DOI-grouped 5-fold,PCE,Absorber composition,data completeness,0.0007012826243391828,0.040997533768408076
+DOI-grouped 5-fold,PCE,Electron-transport layer,category,0.18991654441379938,25.609757947586413
+DOI-grouped 5-fold,PCE,Electron-transport layer,count,0.202653316074363,27.32727887377809
+DOI-grouped 5-fold,PCE,Electron-transport layer,material,0.33017120709212217,44.522738769236405
+DOI-grouped 5-fold,PCE,Electron-transport layer,other material,0.01883776655976264,2.540224409399086
+DOI-grouped 5-fold,PCE,Hole-transport layer,category,0.33293893627609544,27.526745619775422
+DOI-grouped 5-fold,PCE,Hole-transport layer,count,0.1590157074225653,13.14711032818262
+DOI-grouped 5-fold,PCE,Hole-transport layer,material,0.7060902841706428,58.378175452697064
+DOI-grouped 5-fold,PCE,Hole-transport layer,other material,0.011465781732741005,0.9479685993448952
+DOI-grouped 5-fold,PCE,Solvent/additive/quench,category,0.45382155773274546,22.93660334441002
+DOI-grouped 5-fold,PCE,Solvent/additive/quench,count,0.832403202712297,42.07050493284855
+DOI-grouped 5-fold,PCE,Solvent/additive/quench,material,0.6818231055957207,34.46003359168855
+DOI-grouped 5-fold,PCE,Solvent/additive/quench,other material,0.010543082750912789,0.5328581310528809
+DOI-grouped 5-fold,PCE,Thermal processing,process,0.39158619535512,100.0
+DOI-grouped 5-fold,Voc,Absorber composition,category,0.0010013766731354805,1.6239757429936859
+DOI-grouped 5-fold,Voc,Absorber composition,class flag,0.011442766235268471,18.55722756216934
+DOI-grouped 5-fold,Voc,Absorber composition,composition,0.04916906057329765,79.73958633048709
+DOI-grouped 5-fold,Voc,Absorber composition,data completeness,4.884273147104691e-05,0.07921036434988238
+DOI-grouped 5-fold,Voc,Electron-transport layer,category,0.005780421577744001,29.232348785944385
+DOI-grouped 5-fold,Voc,Electron-transport layer,count,0.0027840374687863783,14.079242011352381
+DOI-grouped 5-fold,Voc,Electron-transport layer,material,0.010752976268952082,54.37920894753658
+DOI-grouped 5-fold,Voc,Electron-transport layer,other material,0.00045662259574281625,2.309200255166655
+DOI-grouped 5-fold,Voc,Hole-transport layer,category,0.011962553879379218,29.39514026260123
+DOI-grouped 5-fold,Voc,Hole-transport layer,count,0.005011120542566032,12.313640774939188
+DOI-grouped 5-fold,Voc,Hole-transport layer,material,0.023373332435814412,57.434423475367936
+DOI-grouped 5-fold,Voc,Hole-transport layer,other material,0.00034867879814075585,0.8567954870916429
+DOI-grouped 5-fold,Voc,Solvent/additive/quench,category,0.01195295100120012,25.33347838541114
+DOI-grouped 5-fold,Voc,Solvent/additive/quench,count,0.01893323736931645,40.127727421728636
+DOI-grouped 5-fold,Voc,Solvent/additive/quench,material,0.015927687251594158,33.75766542315249
+DOI-grouped 5-fold,Voc,Solvent/additive/quench,other material,0.00036855554408672154,0.7811287697077446
+DOI-grouped 5-fold,Voc,Thermal processing,process,0.009614174399927813,100.0

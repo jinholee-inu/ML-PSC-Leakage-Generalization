@@ -1,0 +1,27 @@
+{
+  "status": "passed",
+  "explained_DOI_groups": 1027,
+  "heldout_DOI_partition_instances": 1050,
+  "local_rows": 483000,
+  "duplicate_local_keys": 0,
+  "selected_parent_families": [
+    "Absorber composition",
+    "Solvent/additive/quench",
+    "Hole-transport layer",
+    "Electron-transport layer",
+    "Thermal processing"
+  ],
+  "max_child_parent_difference": 3.907985046680551e-14,
+  "max_archived_parent_SHAP_difference": 2.842170943040401e-14,
+  "max_archived_prediction_difference": 7.105427357601002e-15,
+  "max_hierarchical_additivity_residual": 4.263256414560601e-14,
+  "max_terminal_path_prediction_difference": 0.0,
+  "median_local_MCSE": 0.0,
+  "p95_local_MCSE": 0.08060016493407482,
+  "finite_local_values": true,
+  "grouped_boundary_DOI_overlap": 0,
+  "chronological_boundary_DOI_overlap": 0,
+  "historical_vocabulary_selection": "DOI prevalence in train_through_2018 only",
+  "bootstrap_replicates": 1000,
+  "hierarchical_permutations": 48
+}

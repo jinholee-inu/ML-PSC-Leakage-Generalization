@@ -1,0 +1,41 @@
+scheme,target,parent_family,shared_subgroups,RF_CatBoost_Spearman_rho,top_n,top_n_overlap
+DOI-grouped 5-fold,PCE,Absorber composition,32,0.9431818181818182,5,4
+DOI-grouped 5-fold,PCE,Electron-transport layer,21,0.890909090909091,5,4
+DOI-grouped 5-fold,PCE,Hole-transport layer,18,0.9422084623323013,5,5
+DOI-grouped 5-fold,PCE,Thermal processing,4,1.0,4,4
+DOI-grouped 5-fold,PCE,Solvent/additive/quench,40,0.9410332786852195,5,4
+DOI-grouped 5-fold,Voc,Absorber composition,32,0.8991935483870968,5,5
+DOI-grouped 5-fold,Voc,Electron-transport layer,21,0.896103896103896,5,5
+DOI-grouped 5-fold,Voc,Hole-transport layer,18,0.9463364293085655,5,5
+DOI-grouped 5-fold,Voc,Thermal processing,4,1.0,4,4
+DOI-grouped 5-fold,Voc,Solvent/additive/quench,40,0.9355872668947842,5,4
+DOI-grouped 5-fold,Jsc,Absorber composition,32,0.9373167155425218,5,4
+DOI-grouped 5-fold,Jsc,Electron-transport layer,21,0.8818181818181818,5,3
+DOI-grouped 5-fold,Jsc,Hole-transport layer,18,0.9607843137254902,5,5
+DOI-grouped 5-fold,Jsc,Thermal processing,4,1.0,4,4
+DOI-grouped 5-fold,Jsc,Solvent/additive/quench,40,0.9385919630550245,5,4
+DOI-grouped 5-fold,FF,Absorber composition,32,0.9061583577712609,5,4
+DOI-grouped 5-fold,FF,Electron-transport layer,21,0.922077922077922,5,4
+DOI-grouped 5-fold,FF,Hole-transport layer,18,0.9711042311661506,5,4
+DOI-grouped 5-fold,FF,Thermal processing,4,1.0,4,4
+DOI-grouped 5-fold,FF,Solvent/additive/quench,40,0.9481694320657897,5,4
+Chronological >2018,PCE,Absorber composition,32,0.887788838568966,5,4
+Chronological >2018,PCE,Electron-transport layer,21,0.7921737832082433,5,4
+Chronological >2018,PCE,Hole-transport layer,18,0.9421433031154874,5,5
+Chronological >2018,PCE,Thermal processing,4,0.7999999999999999,4,4
+Chronological >2018,PCE,Solvent/additive/quench,40,0.83094564235102,5,4
+Chronological >2018,Voc,Absorber composition,32,0.8914558721855251,5,4
+Chronological >2018,Voc,Electron-transport layer,21,0.7804088260318832,5,5
+Chronological >2018,Voc,Hole-transport layer,18,0.9504900876392127,5,5
+Chronological >2018,Voc,Thermal processing,4,0.6000000000000001,4,4
+Chronological >2018,Voc,Solvent/additive/quench,40,0.8131247684333845,5,5
+Chronological >2018,Jsc,Absorber composition,32,0.8870554318456539,5,4
+Chronological >2018,Jsc,Electron-transport layer,21,0.8065531753126833,5,5
+Chronological >2018,Jsc,Hole-transport layer,18,0.9546634799010753,5,5
+Chronological >2018,Jsc,Thermal processing,4,0.6000000000000001,4,4
+Chronological >2018,Jsc,Solvent/additive/quench,40,0.8425102520209748,5,4
+Chronological >2018,FF,Absorber composition,32,0.887788838568966,5,4
+Chronological >2018,FF,Electron-transport layer,21,0.7882521308161233,5,5
+Chronological >2018,FF,Hole-transport layer,18,0.9233630379371055,5,4
+Chronological >2018,FF,Thermal processing,4,0.7999999999999999,4,4
+Chronological >2018,FF,Solvent/additive/quench,40,0.8135039359635471,5,5

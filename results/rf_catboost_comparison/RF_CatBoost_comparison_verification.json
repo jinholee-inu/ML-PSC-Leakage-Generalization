@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "RF_CatBoost_prediction_record_alignment": 42291,
+  "RF_CatBoost_SHAP_local_key_alignment": 46200,
+  "chronological_PCE_family_rank_rho": 0.9818181818181818,
+  "chronological_PCE_top5_overlap": 5,
+  "bootstrap_replicates": 1000,
+  "duplicate_family_comparison_keys": 0,
+  "duplicate_uncertainty_comparison_keys": 0
+}

@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "prediction_rows": 42291,
+  "expected_prediction_rows": 42291,
+  "duplicate_prediction_keys": 0,
+  "max_archived_prediction_difference": 3.552713678800501e-15,
+  "grouped_boundary_DOI_overlap": 0,
+  "chronological_boundary_DOI_overlap": 0,
+  "bootstrap_replicates": 1000,
+  "raw_quantile_crossing_fraction": 0.0,
+  "finite_interval_bounds": true,
+  "interval_order_valid": true,
+  "uncertainty_target": "PCE"
+}

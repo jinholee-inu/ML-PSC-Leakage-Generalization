@@ -1,0 +1,73 @@
+{
+  "status": "completed",
+  "runtime_seconds": 328.5876073599993,
+  "software": {
+    "python": "3.12.13",
+    "platform": "Linux-6.18.35-x86_64-with-glibc2.39",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scikit_learn": "1.8.0",
+    "catboost": "1.2.10"
+  },
+  "inputs": {
+    "raw_sha256": "9d30614b3a9228f2d66d4b09791e3210316fb717a17c11d3b70f18302ff074bb",
+    "cohort_sha256": "c8e637a7f6e2e47749642b313590377b0a6a4450f2a6519e04f1fbc9fc0f0bd6",
+    "split_manifest_sha256": "771d200195a14370a42d8f8ab7e1a39c712413e57858954b8103e3931f4ac330",
+    "parent_local_SHAP_sha256": "6ca2f5b3fbf4aad9627290099d95a9a96617a924ed0f2e0e2cc8c822375ef0a4",
+    "analysis_code_sha256": "94755e3c9ff3c0e8eb1c10564d1926e2779b69541e041ec465281f944ad179ec"
+  },
+  "model": {
+    "training_weighting": "Full 1/n_DOI",
+    "model": "CatBoost",
+    "selection_source": "/workspace/scratch/1d2940d5fcd3/work/catboost/results/catboost_model_selection.csv"
+  },
+  "hierarchical_attribution": {
+    "method": "nested interventional Monte-Carlo Shapley/Owen paths",
+    "selected_parent_families": [
+      "Absorber composition",
+      "Solvent/additive/quench",
+      "Hole-transport layer",
+      "Electron-transport layer",
+      "Thermal processing"
+    ],
+    "permutations_per_record": 48,
+    "background": "one record per training DOI, randomly sampled",
+    "evaluation": "one held-out record per DOI",
+    "material_vocabulary": "top role-specific tokens by DOI prevalence in <=2018 training only; remaining tokens pooled",
+    "role_top_k": {
+      "solv": 10,
+      "add": 12,
+      "quench": 10,
+      "htl": 15,
+      "etl": 18
+    }
+  },
+  "runtime_note": "A repeated non-numerical sklearn parallel-configuration warning was suppressed for reproducible reruns; numerical equivalence is assessed by frozen-prediction and parent-SHAP checks.",
+  "verification": {
+    "status": "passed",
+    "explained_DOI_groups": 1027,
+    "heldout_DOI_partition_instances": 1050,
+    "local_rows": 483000,
+    "duplicate_local_keys": 0,
+    "selected_parent_families": [
+      "Absorber composition",
+      "Solvent/additive/quench",
+      "Hole-transport layer",
+      "Electron-transport layer",
+      "Thermal processing"
+    ],
+    "max_child_parent_difference": 3.907985046680551e-14,
+    "max_archived_parent_SHAP_difference": 2.842170943040401e-14,
+    "max_archived_prediction_difference": 7.105427357601002e-15,
+    "max_hierarchical_additivity_residual": 4.263256414560601e-14,
+    "max_terminal_path_prediction_difference": 0.0,
+    "median_local_MCSE": 0.0,
+    "p95_local_MCSE": 0.08060016493407482,
+    "finite_local_values": true,
+    "grouped_boundary_DOI_overlap": 0,
+    "chronological_boundary_DOI_overlap": 0,
+    "historical_vocabulary_selection": "DOI prevalence in train_through_2018 only",
+    "bootstrap_replicates": 1000,
+    "hierarchical_permutations": 48
+  }
+}

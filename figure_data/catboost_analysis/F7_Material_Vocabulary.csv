@@ -1,0 +1,304 @@
+role,role_label,token,display_label,encoded_feature,historical_train_record_prevalence,historical_train_DOI_prevalence,DOI_prevalence_rank,selected_as_individual_subgroup
+solv,Solvent material,dmf,DMF,materials__solv__dmf,18588,3641,1,True
+solv,Solvent material,dmso,DMSO,materials__solv__dmso,10324,1862,2,True
+solv,Solvent material,ipa,IPA,materials__solv__ipa,5855,1243,3,True
+solv,Solvent material,gbl,GBL,materials__solv__gbl,2945,563,4,True
+solv,Solvent material,unknown,unknown,materials__solv__unknown,1029,213,5,True
+solv,Solvent material,nmp,NMP,materials__solv__nmp,190,53,6,True
+solv,Solvent material,ethanol,ethanol,materials__solv__ethanol,222,48,7,True
+solv,Solvent material,methanol,methanol,materials__solv__methanol,155,34,8,True
+solv,Solvent material,h2o,H2O,materials__solv__h2o,86,18,9,True
+solv,Solvent material,acetonitrile,acetonitrile,materials__solv__acetonitrile,56,15,10,True
+solv,Solvent material,dimethylacetamide,dimethylacetamide,materials__solv__dimethylacetamide,51,13,11,False
+solv,Solvent material,toluene,toluene,materials__solv__toluene,46,13,12,False
+solv,Solvent material,octane,octane,materials__solv__octane,38,8,13,False
+solv,Solvent material,cyclohexane,cyclohexane,materials__solv__cyclohexane,35,8,14,False
+solv,Solvent material,chlorobenzene,chlorobenzene,materials__solv__chlorobenzene,22,7,15,False
+solv,Solvent material,methylamine,methylamine,materials__solv__methylamine,17,6,16,False
+solv,Solvent material,ethyl_acetate,ethyl acetate,materials__solv__ethyl_acetate,26,5,17,False
+solv,Solvent material,tbp,tbp,materials__solv__tbp,19,5,18,False
+solv,Solvent material,2_methoxyethanol,2 methoxyethanol,materials__solv__2_methoxyethanol,16,5,19,False
+solv,Solvent material,methyl_acetate,methyl acetate,materials__solv__methyl_acetate,17,4,20,False
+solv,Solvent material,thf,thf,materials__solv__thf,17,3,21,False
+solv,Solvent material,7,7,materials__solv__7,15,3,22,False
+solv,Solvent material,water,water,materials__solv__water,14,3,23,False
+solv,Solvent material,cyclohexyl_2_pyrrolidone,cyclohexyl 2 pyrrolidone,materials__solv__cyclohexyl_2_pyrrolidone,13,3,24,False
+solv,Solvent material,hexane,hexane,materials__solv__hexane,13,3,25,False
+solv,Solvent material,nnp,nnp,materials__solv__nnp,15,2,26,False
+solv,Solvent material,butylamine,butylamine,materials__solv__butylamine,14,2,27,False
+solv,Solvent material,butanol,butanol,materials__solv__butanol,13,2,28,False
+solv,Solvent material,cyclohexene,cyclohexene,materials__solv__cyclohexene,13,2,29,False
+solv,Solvent material,methoxyactonitrile,methoxyactonitrile,materials__solv__methoxyactonitrile,11,1,30,False
+add,Additive,cl,Cl (database token),materials__add__cl,3932,822,1,True
+add,Additive,undoped,undoped,materials__add__undoped,499,149,2,True
+add,Additive,hi,hi,materials__add__hi,178,49,3,True
+add,Additive,snf2,SnF2,materials__add__snf2,196,44,4,True
+add,Additive,5_avai,5-AVAI,materials__add__5_avai,154,34,5,True
+add,Additive,acetate,acetate,materials__add__acetate,190,29,6,True
+add,Additive,nh4cl,NH4Cl,materials__add__nh4cl,67,26,7,True
+add,Additive,pb_scn_2,Pb(SCN)2,materials__add__pb_scn_2,113,22,8,True
+add,Additive,rb,Rb,materials__add__rb,76,15,9,True
+add,Additive,rbi,rbi,materials__add__rbi,49,13,10,True
+add,Additive,peai,PEAI,materials__add__peai,45,13,11,True
+add,Additive,h2o,H2O,materials__add__h2o,47,12,12,True
+add,Additive,hcl,hcl,materials__add__hcl,45,11,13,False
+add,Additive,dio,dio,materials__add__dio,32,11,14,False
+add,Additive,ki,ki,materials__add__ki,51,10,15,False
+add,Additive,hbr,hbr,materials__add__hbr,56,9,16,False
+add,Additive,nh4scn,nh4scn,materials__add__nh4scn,33,9,17,False
+add,Additive,scn,scn,materials__add__scn,29,9,18,False
+add,Additive,pcbm_60,PCBM-60,materials__add__pcbm_60,14,8,19,False
+add,Additive,pvp,pvp,materials__add__pvp,33,7,20,False
+add,Additive,pbcl2,pbcl2,materials__add__pbcl2,22,7,21,False
+add,Additive,nai,nai,materials__add__nai,14,7,22,False
+add,Additive,hpa,hpa,materials__add__hpa,28,6,23,False
+add,Additive,thiourea,thiourea,materials__add__thiourea,27,6,24,False
+add,Additive,maac,maac,materials__add__maac,25,6,25,False
+add,Additive,urea,urea,materials__add__urea,25,6,26,False
+add,Additive,macl,macl,materials__add__macl,15,6,27,False
+add,Additive,nh4i,nh4i,materials__add__nh4i,33,5,28,False
+add,Additive,tbp,tbp,materials__add__tbp,31,5,29,False
+add,Additive,1_8_diiodooctane,1 8 diiodooctane,materials__add__1_8_diiodooctane,21,5,30,False
+add,Additive,kcl,kcl,materials__add__kcl,18,5,31,False
+add,Additive,hypophosphorous_acid,hypophosphorous acid,materials__add__hypophosphorous_acid,14,5,32,False
+add,Additive,br,br,materials__add__br,12,5,33,False
+add,Additive,no3,no3,materials__add__no3,12,5,34,False
+add,Additive,nio_np,NiO nanoparticles,materials__add__nio_np,27,4,35,False
+add,Additive,h3po2,h3po2,materials__add__h3po2,17,4,36,False
+add,Additive,lii,lii,materials__add__lii,17,4,37,False
+add,Additive,sr,sr,materials__add__sr,15,4,38,False
+add,Additive,csi,csi,materials__add__csi,14,4,39,False
+add,Additive,n_cyclohexyl_2_pyrrolidone,n cyclohexyl 2 pyrrolidone,materials__add__n_cyclohexyl_2_pyrrolidone,10,4,40,False
+add,Additive,peg,peg,materials__add__peg,34,3,41,False
+add,Additive,ba,ba,materials__add__ba,18,3,42,False
+add,Additive,pb_oac_2,pb oac 2,materials__add__pb_oac_2,17,3,43,False
+add,Additive,mwcnts,mwcnts,materials__add__mwcnts,16,3,44,False
+add,Additive,ma,MA,materials__add__ma,15,3,45,False
+add,Additive,c70,c70,materials__add__c70,11,3,46,False
+add,Additive,mabr,mabr,materials__add__mabr,11,3,47,False
+add,Additive,mn,mn,materials__add__mn,11,3,48,False
+add,Additive,pbac2,pbac2,materials__add__pbac2,11,3,49,False
+add,Additive,tio2_np,TiO2 nanoparticles,materials__add__tio2_np,11,3,50,False
+add,Additive,c60,C60,materials__add__c60,10,3,51,False
+add,Additive,li_tfsi,li tfsi,materials__add__li_tfsi,10,3,52,False
+add,Additive,nh4,nh4,materials__add__nh4,10,3,53,False
+add,Additive,ag,ag,materials__add__ag,21,2,54,False
+add,Additive,cai2,cai2,materials__add__cai2,18,2,55,False
+add,Additive,al2o3_np,al2o3 np,materials__add__al2o3_np,15,2,56,False
+add,Additive,i2,i2,materials__add__i2,13,2,57,False
+add,Additive,n2h5cl,n2h5cl,materials__add__n2h5cl,13,2,58,False
+add,Additive,pei,PEI,materials__add__pei,13,2,59,False
+add,Additive,beta_cyclodextrin,beta cyclodextrin,materials__add__beta_cyclodextrin,12,2,60,False
+add,Additive,itic,itic,materials__add__itic,12,2,61,False
+add,Additive,sri2,sri2,materials__add__sri2,11,2,62,False
+add,Additive,teos,teos,materials__add__teos,11,2,63,False
+add,Additive,graphene_qds,graphene qds,materials__add__graphene_qds,10,2,64,False
+add,Additive,pbs_np,pbs np,materials__add__pbs_np,10,2,65,False
+add,Additive,hexamethylphosphoramide,hexamethylphosphoramide,materials__add__hexamethylphosphoramide,30,1,66,False
+add,Additive,spiro,spiro,materials__add__spiro,22,1,67,False
+add,Additive,etoh,etoh,materials__add__etoh,17,1,68,False
+add,Additive,phenylethylammonium_iodide,phenylethylammonium iodide,materials__add__phenylethylammonium_iodide,17,1,69,False
+add,Additive,byk333,byk333,materials__add__byk333,15,1,70,False
+add,Additive,hydrazine,hydrazine,materials__add__hydrazine,14,1,71,False
+add,Additive,meh_ppv,meh ppv,materials__add__meh_ppv,13,1,72,False
+add,Additive,melaminium_iodine,melaminium iodine,materials__add__melaminium_iodine,12,1,73,False
+add,Additive,pea2pbi4,pea2pbi4,materials__add__pea2pbi4,12,1,74,False
+add,Additive,sb,sb,materials__add__sb,12,1,75,False
+add,Additive,ti3c2tx,ti3c2tx,materials__add__ti3c2tx,11,1,76,False
+add,Additive,eni2,eni2,materials__add__eni2,10,1,77,False
+add,Additive,nap_1_3_aminopropylpyrrolidine,nap 1 3 aminopropylpyrrolidine,materials__add__nap_1_3_aminopropylpyrrolidine,10,1,78,False
+quench,Quench material,chlorobenzene,chlorobenzene,materials__quench__chlorobenzene,4888,940,1,True
+quench,Quench material,toluene,toluene,materials__quench__toluene,2449,446,2,True
+quench,Quench material,diethyl_ether,diethyl ether,materials__quench__diethyl_ether,1452,276,3,True
+quench,Quench material,ethyl_acetate,ethyl acetate,materials__quench__ethyl_acetate,197,42,4,True
+quench,Quench material,n2,N2,materials__quench__n2,199,37,5,True
+quench,Quench material,vacuum,vacuum,materials__quench__vacuum,115,26,6,True
+quench,Quench material,ipa,IPA,materials__quench__ipa,52,19,7,True
+quench,Quench material,anisole,anisole,materials__quench__anisole,80,18,8,True
+quench,Quench material,ar,Ar,materials__quench__ar,117,16,9,True
+quench,Quench material,ethyl_ether,ethyl ether,materials__quench__ethyl_ether,85,16,10,True
+quench,Quench material,trifluorotoluene,trifluorotoluene,materials__quench__trifluorotoluene,62,16,11,False
+quench,Quench material,chloroform,chloroform,materials__quench__chloroform,60,14,12,False
+quench,Quench material,2_butanol,2-butanol,materials__quench__2_butanol,81,11,13,False
+quench,Quench material,air,air,materials__quench__air,55,9,14,False
+quench,Quench material,gas,gas,materials__quench__gas,43,8,15,False
+quench,Quench material,hot_air,hot air,materials__quench__hot_air,20,7,16,False
+quench,Quench material,ether,ether,materials__quench__ether,40,6,17,False
+quench,Quench material,dichloromethane,dichloromethane,materials__quench__dichloromethane,36,6,18,False
+quench,Quench material,antisolvent,antisolvent,materials__quench__antisolvent,23,6,19,False
+quench,Quench material,hexane,hexane,materials__quench__hexane,13,3,20,False
+htl,HTL material,spiro_meotad,Spiro-OMeTAD,materials__htl__spiro_meotad,12440,2680,1,True
+htl,HTL material,pedot_pss,PEDOT:PSS,materials__htl__pedot_pss,4664,973,2,True
+htl,HTL material,nio_c,NiO compact,materials__htl__nio_c,894,204,3,True
+htl,HTL material,ptaa,PTAA,materials__htl__ptaa,838,196,4,True
+htl,HTL material,p3ht,P3HT,materials__htl__p3ht,601,174,5,True
+htl,HTL material,nio_np,NiO nanoparticles,materials__htl__nio_np,202,50,6,True
+htl,HTL material,cuscn,CuSCN,materials__htl__cuscn,133,38,7,True
+htl,HTL material,polytpd,poly-TPD,materials__htl__polytpd,93,26,8,True
+htl,HTL material,graphene_oxide,graphene oxide,materials__htl__graphene_oxide,70,25,9,True
+htl,HTL material,nio_mp,NiO mesoporous,materials__htl__nio_mp,115,24,10,True
+htl,HTL material,moo3,MoO3,materials__htl__moo3,112,23,11,True
+htl,HTL material,cui,CuI,materials__htl__cui,77,23,12,True
+htl,HTL material,cupc,cupc,materials__htl__cupc,47,17,13,True
+htl,HTL material,i2,i2,materials__htl__i2,38,14,14,True
+htl,HTL material,pcdtbt,pcdtbt,materials__htl__pcdtbt,28,12,15,True
+htl,HTL material,tatm,tatm,materials__htl__tatm,51,10,16,False
+htl,HTL material,vox,vox,materials__htl__vox,45,10,17,False
+htl,HTL material,swcnts,swcnts,materials__htl__swcnts,32,10,18,False
+htl,HTL material,lii,lii,materials__htl__lii,26,10,19,False
+htl,HTL material,ptb7,ptb7,materials__htl__ptb7,16,10,20,False
+htl,HTL material,pedot,pedot,materials__htl__pedot,43,9,21,False
+htl,HTL material,cu2o,cu2o,materials__htl__cu2o,36,9,22,False
+htl,HTL material,pmma,pmma,materials__htl__pmma,31,9,23,False
+htl,HTL material,nio,nio,materials__htl__nio,26,9,24,False
+htl,HTL material,tbp,tbp,materials__htl__tbp,25,9,25,False
+htl,HTL material,p3ct_na,P3CT-Na,materials__htl__p3ct_na,96,8,26,False
+htl,HTL material,moox,moox,materials__htl__moox,41,8,27,False
+htl,HTL material,rgo,rgo,materials__htl__rgo,23,8,28,False
+htl,HTL material,pcpdtbt,pcpdtbt,materials__htl__pcpdtbt,13,8,29,False
+htl,HTL material,f6_tcnnq,f6 tcnnq,materials__htl__f6_tcnnq,43,7,30,False
+htl,HTL material,al2o3_c,al2o3 c,materials__htl__al2o3_c,27,7,31,False
+htl,HTL material,ethyl_acetate,ethyl acetate,materials__htl__ethyl_acetate,22,7,32,False
+htl,HTL material,p3ct_k,p3ct k,materials__htl__p3ct_k,21,7,33,False
+htl,HTL material,carbon_nt,carbon nt,materials__htl__carbon_nt,18,7,34,False
+htl,HTL material,au_np,au np,materials__htl__au_np,16,7,35,False
+htl,HTL material,mos2,mos2,materials__htl__mos2,25,6,36,False
+htl,HTL material,urea,urea,materials__htl__urea,21,6,37,False
+htl,HTL material,graphene,graphene,materials__htl__graphene,13,6,38,False
+htl,HTL material,nimglio,NiMgLiO,materials__htl__nimglio,108,5,39,False
+htl,HTL material,pcbm_60,PCBM-60,materials__htl__pcbm_60,27,5,40,False
+htl,HTL material,al2o3_mp,Al2O3 mesoporous,materials__htl__al2o3_mp,21,5,41,False
+htl,HTL material,cuox,cuox,materials__htl__cuox,18,5,42,False
+htl,HTL material,carbon,carbon,materials__htl__carbon,16,5,43,False
+htl,HTL material,cbp,cbp,materials__htl__cbp,10,5,44,False
+htl,HTL material,tapc,tapc,materials__htl__tapc,41,4,45,False
+htl,HTL material,ptpd,ptpd,materials__htl__ptpd,31,4,46,False
+htl,HTL material,m_mtdata,m mtdata,materials__htl__m_mtdata,20,4,47,False
+htl,HTL material,pani,pani,materials__htl__pani,18,4,48,False
+htl,HTL material,cucro2,cucro2,materials__htl__cucro2,16,4,49,False
+htl,HTL material,v2o5,v2o5,materials__htl__v2o5,16,4,50,False
+htl,HTL material,pbs_qds,pbs qds,materials__htl__pbs_qds,15,4,51,False
+htl,HTL material,tpd,tpd,materials__htl__tpd,15,4,52,False
+htl,HTL material,htm,htm,materials__htl__htm,14,4,53,False
+htl,HTL material,meh_ppv,meh ppv,materials__htl__meh_ppv,11,4,54,False
+htl,HTL material,cuo,cuo,materials__htl__cuo,10,4,55,False
+htl,HTL material,nimglio_c,nimglio c,materials__htl__nimglio_c,29,3,56,False
+htl,HTL material,npb,npb,materials__htl__npb,19,3,57,False
+htl,HTL material,tptpa,tptpa,materials__htl__tptpa,18,3,58,False
+htl,HTL material,meo_tpd,meo tpd,materials__htl__meo_tpd,15,3,59,False
+htl,HTL material,mwcnts,mwcnts,materials__htl__mwcnts,14,3,60,False
+htl,HTL material,cubupc,cubupc,materials__htl__cubupc,10,3,61,False
+htl,HTL material,pvp,pvp,materials__htl__pvp,10,3,62,False
+htl,HTL material,pfn,pfn,materials__htl__pfn,18,2,63,False
+htl,HTL material,asy_pbtbdt,asy pbtbdt,materials__htl__asy_pbtbdt,17,2,64,False
+htl,HTL material,wo3,wo3,materials__htl__wo3,17,2,65,False
+htl,HTL material,ts_cupc,ts cupc,materials__htl__ts_cupc,16,2,66,False
+htl,HTL material,pss_na,pss na,materials__htl__pss_na,13,2,67,False
+htl,HTL material,nimgo,nimgo,materials__htl__nimgo,12,2,68,False
+htl,HTL material,pvbt_so3,pvbt so3,materials__htl__pvbt_so3,12,2,69,False
+htl,HTL material,cupc_tbu_4,cupc tbu 4,materials__htl__cupc_tbu_4,27,1,70,False
+htl,HTL material,eh44,eh44,materials__htl__eh44,23,1,71,False
+htl,HTL material,tt1,tt1,materials__htl__tt1,21,1,72,False
+htl,HTL material,spiro_p_xylene,spiro p xylene,materials__htl__spiro_p_xylene,18,1,73,False
+htl,HTL material,xpp,xpp,materials__htl__xpp,17,1,74,False
+htl,HTL material,p_pfp_o,p pfp o,materials__htl__p_pfp_o,16,1,75,False
+htl,HTL material,a102,a102,materials__htl__a102,14,1,76,False
+htl,HTL material,poly_tbd,poly tbd,materials__htl__poly_tbd,14,1,77,False
+htl,HTL material,a101,a101,materials__htl__a101,13,1,78,False
+htl,HTL material,tt80,tt80,materials__htl__tt80,13,1,79,False
+htl,HTL material,v997,v997,materials__htl__v997,12,1,80,False
+htl,HTL material,dr3tbdtt,dr3tbdtt,materials__htl__dr3tbdtt,11,1,81,False
+htl,HTL material,dm,dm,materials__htl__dm,10,1,82,False
+htl,HTL material,poly_2_ethyl_2_oxazoline,poly 2 ethyl 2 oxazoline,materials__htl__poly_2_ethyl_2_oxazoline,10,1,83,False
+etl,ETL material,tio2_c,TiO2 compact,materials__etl__tio2_c,13325,2732,1,True
+etl,ETL material,tio2_mp,TiO2 mesoporous,materials__etl__tio2_mp,8209,1703,2,True
+etl,ETL material,pcbm_60,PCBM-60,materials__etl__pcbm_60,5948,1213,3,True
+etl,ETL material,bcp,BCP,materials__etl__bcp,2470,452,4,True
+etl,ETL material,c60,C60,materials__etl__c60,1855,366,5,True
+etl,ETL material,sno2_c,SnO2 compact,materials__etl__sno2_c,936,190,6,True
+etl,ETL material,zno_c,ZnO compact,materials__etl__zno_c,683,163,7,True
+etl,ETL material,zno_np,ZnO nanoparticles,materials__etl__zno_np,521,114,8,True
+etl,ETL material,lif,LiF,materials__etl__lif,538,108,9,True
+etl,ETL material,zro2_mp,ZrO2 mesoporous,materials__etl__zro2_mp,380,95,10,True
+etl,ETL material,sno2_np,SnO2 nanoparticles,materials__etl__sno2_np,471,92,11,True
+etl,ETL material,tio2_nw,TiO2 nanowires,materials__etl__tio2_nw,313,78,12,True
+etl,ETL material,al2o3_mp,Al2O3 mesoporous,materials__etl__al2o3_mp,339,77,13,True
+etl,ETL material,tio2_np,TiO2 nanoparticles,materials__etl__tio2_np,275,61,14,True
+etl,ETL material,bphen,BPhen,materials__etl__bphen,338,57,15,True
+etl,ETL material,zno_nw,ZnO nanowires,materials__etl__zno_nw,216,47,16,True
+etl,ETL material,pcbm_70,PCBM-70,materials__etl__pcbm_70,206,46,17,True
+etl,ETL material,bis_c60,bis-C60,materials__etl__bis_c60,221,40,18,True
+etl,ETL material,pei,PEI,materials__etl__pei,168,39,19,False
+etl,ETL material,rhodamine_101,rhodamine 101,materials__etl__rhodamine_101,127,25,20,False
+etl,ETL material,zno,zno,materials__etl__zno,54,25,21,False
+etl,ETL material,peie,peie,materials__etl__peie,97,22,22,False
+etl,ETL material,tio2,tio2,materials__etl__tio2,80,22,23,False
+etl,ETL material,c60_sam,c60 sam,materials__etl__c60_sam,83,17,24,False
+etl,ETL material,pfn,pfn,materials__etl__pfn,67,16,25,False
+etl,ETL material,azo_np,azo np,materials__etl__azo_np,72,14,26,False
+etl,ETL material,icba,icba,materials__etl__icba,40,14,27,False
+etl,ETL material,cds,cds,materials__etl__cds,63,12,28,False
+etl,ETL material,al2o3_c,al2o3 c,materials__etl__al2o3_c,34,12,29,False
+etl,ETL material,tio2_nt,tio2 nt,materials__etl__tio2_nt,32,12,30,False
+etl,ETL material,nb2o5,nb2o5,materials__etl__nb2o5,74,11,31,False
+etl,ETL material,zr_acac_4,zr acac 4,materials__etl__zr_acac_4,53,11,32,False
+etl,ETL material,c70,c70,materials__etl__c70,37,11,33,False
+etl,ETL material,mgo,mgo,materials__etl__mgo,31,10,34,False
+etl,ETL material,sno2,sno2,materials__etl__sno2,25,10,35,False
+etl,ETL material,zno_mp,zno mp,materials__etl__zno_mp,41,9,36,False
+etl,ETL material,sno2_mp,sno2 mp,materials__etl__sno2_mp,31,9,37,False
+etl,ETL material,sio2_mp,sio2 mp,materials__etl__sio2_mp,28,9,38,False
+etl,ETL material,azo,azo,materials__etl__azo,31,7,39,False
+etl,ETL material,graphene,graphene,materials__etl__graphene,20,7,40,False
+etl,ETL material,tio2_nanosphere,tio2 nanosphere,materials__etl__tio2_nanosphere,17,7,41,False
+etl,ETL material,azo_c,azo c,materials__etl__azo_c,25,6,42,False
+etl,ETL material,ag_np,ag np,materials__etl__ag_np,24,6,43,False
+etl,ETL material,pdino,pdino,materials__etl__pdino,23,6,44,False
+etl,ETL material,cs2co3,cs2co3,materials__etl__cs2co3,18,6,45,False
+etl,ETL material,pn4n,pn4n,materials__etl__pn4n,14,6,46,False
+etl,ETL material,zn2sno4,zn2sno4,materials__etl__zn2sno4,14,6,47,False
+etl,ETL material,itic,itic,materials__etl__itic,21,5,48,False
+etl,ETL material,phlm,phlm,materials__etl__phlm,21,5,49,False
+etl,ETL material,carbon_qds,carbon qds,materials__etl__carbon_qds,18,5,50,False
+etl,ETL material,iph,iph,materials__etl__iph,18,5,51,False
+etl,ETL material,au_np,au np,materials__etl__au_np,16,5,52,False
+etl,ETL material,pmma,pmma,materials__etl__pmma,11,5,53,False
+etl,ETL material,pfn_br,pfn br,materials__etl__pfn_br,16,4,54,False
+etl,ETL material,sno2_nw,sno2 nw,materials__etl__sno2_nw,16,4,55,False
+etl,ETL material,in2o3,in2o3,materials__etl__in2o3,14,4,56,False
+etl,ETL material,graphene_qds,graphene qds,materials__etl__graphene_qds,12,4,57,False
+etl,ETL material,pcba,pcba,materials__etl__pcba,11,4,58,False
+etl,ETL material,ca,ca,materials__etl__ca,26,3,59,False
+etl,ETL material,sio2_io,sio2 io,materials__etl__sio2_io,21,3,60,False
+etl,ETL material,mgo_c,mgo c,materials__etl__mgo_c,17,3,61,False
+etl,ETL material,alq3,alq3,materials__etl__alq3,14,3,62,False
+etl,ETL material,wox,wox,materials__etl__wox,14,3,63,False
+etl,ETL material,znmgo,znmgo,materials__etl__znmgo,14,3,64,False
+etl,ETL material,c60_n,c60 n,materials__etl__c60_n,11,3,65,False
+etl,ETL material,pteg_1,pteg 1,materials__etl__pteg_1,11,3,66,False
+etl,ETL material,tipd,tipd,materials__etl__tipd,10,3,67,False
+etl,ETL material,tio2_nanofibers,tio2 nanofibers,materials__etl__tio2_nanofibers,24,2,68,False
+etl,ETL material,carbon_mp,carbon mp,materials__etl__carbon_mp,17,2,69,False
+etl,ETL material,tis2,tis2,materials__etl__tis2,17,2,70,False
+etl,ETL material,phen_nadpo,phen nadpo,materials__etl__phen_nadpo,16,2,71,False
+etl,ETL material,phim,phim,materials__etl__phim,16,2,72,False
+etl,ETL material,pcbsd,pcbsd,materials__etl__pcbsd,15,2,73,False
+etl,ETL material,cpta,cpta,materials__etl__cpta,14,2,74,False
+etl,ETL material,f_c60,f c60,materials__etl__f_c60,13,2,75,False
+etl,ETL material,nb2o5_c,nb2o5 c,materials__etl__nb2o5_c,13,2,76,False
+etl,ETL material,sio2_np,sio2 np,materials__etl__sio2_np,12,2,77,False
+etl,ETL material,cdse_qds,cdse qds,materials__etl__cdse_qds,11,2,78,False
+etl,ETL material,fpi_peie,fpi peie,materials__etl__fpi_peie,11,2,79,False
+etl,ETL material,znse,znse,materials__etl__znse,11,2,80,False
+etl,ETL material,zto,zto,materials__etl__zto,10,2,81,False
+etl,ETL material,aao,aao,materials__etl__aao,18,1,82,False
+etl,ETL material,ndp_v,ndp v,materials__etl__ndp_v,18,1,83,False
+etl,ETL material,ceox_np,ceox np,materials__etl__ceox_np,15,1,84,False
+etl,ETL material,itcptc_th,itcptc th,materials__etl__itcptc_th,15,1,85,False
+etl,ETL material,itcptc_se,itcptc se,materials__etl__itcptc_se,14,1,86,False
+etl,ETL material,c_hatna,c hatna,materials__etl__c_hatna,12,1,87,False
+etl,ETL material,f_c70,f c70,materials__etl__f_c70,11,1,88,False
+etl,ETL material,rodhamine_101,rodhamine 101,materials__etl__rodhamine_101,11,1,89,False
+etl,ETL material,mats,mats,materials__etl__mats,10,1,90,False
+etl,ETL material,pto,pto,materials__etl__pto,10,1,91,False
+etl,ETL material,tdtp,tdtp,materials__etl__tdtp,10,1,92,False

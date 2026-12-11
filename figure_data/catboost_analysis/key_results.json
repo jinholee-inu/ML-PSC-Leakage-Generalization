@@ -1,0 +1,15 @@
+{
+  "frozen_records": 33175,
+  "normalized_DOI_groups": 6368,
+  "CatBoost_chronological_PCE_R2": 0.445211,
+  "CatBoost_chronological_PCE_MAE": 3.0239,
+  "CatBoost_chronological_95_coverage_publication_balanced": 0.962845,
+  "CatBoost_chronological_95_width": 17.361955,
+  "CatBoost_chronological_uncertainty_error_rho": 0.123331,
+  "CatBoost_chronological_50pct_selective_MAE": 2.896526,
+  "CatBoost_chronological_overall_publication_balanced_MAE": 3.024738,
+  "RF_CatBoost_chronological_PCE_family_rank_rho": 0.981818,
+  "RF_CatBoost_chronological_PCE_top5_overlap": 5,
+  "CatBoost_SHAP_additivity_max_residual": 4.973799150320701e-14,
+  "CatBoost_hierarchical_child_parent_max_difference": 3.907985046680551e-14
+}
