@@ -54,3 +54,12 @@ should be added, and a versioned release should be archived with a persistent DO
 
 The raw 31 March 2022 Perovskite Database snapshot is not redistributed here; provenance
 and checksums are provided under `data/`.
+
+## Revision analyses (PHYSSCR-158384, first revision)
+
+The `revision/` folder contains the code, results, and figures for the analyses added during
+the first revision (Supplementary Methods S2–S9 of the revised manuscript). It uses the same
+frozen data indices, split assignments, and feature builder as the original analysis. See
+[`revision/README.md`](revision/README.md) for pinned software versions, step-by-step execution
+instructions, and the mapping from manuscript items to scripts and outputs.
+
